@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lume Logo Preview</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: #1a0509;
+      color: #fda4af;
+      min-height: 100vh;
+      padding: 40px 20px;
+    }
+    h1 {
+      text-align: center;
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+      background: linear-gradient(135deg, #E11D48, #FB7185);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .subtitle {
+      text-align: center;
+      opacity: 0.7;
+      margin-bottom: 40px;
+    }
+    .logo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      max-width: 1400px;
+      margin: 0 auto;
+    }
+    .logo-card {
+      background: rgba(225, 29, 72, 0.1);
+      border: 1px solid rgba(251, 113, 133, 0.2);
+      border-radius: 20px;
+      padding: 30px;
+      text-align: center;
+      backdrop-filter: blur(10px);
+    }
+    .logo-card h3 {
+      font-size: 1.2rem;
+      margin-bottom: 15px;
+      color: #fb7185;
+    }
+    .logo-card p {
+      font-size: 0.9rem;
+      opacity: 0.7;
+      margin-bottom: 20px;
+      line-height: 1.5;
+    }
+    .logo-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      padding: 20px;
+      background: rgba(0,0,0,0.2);
+      border-radius: 15px;
+      min-height: 150px;
+    }
+    .logo-container img,
+    .logo-container svg {
+      width: 100px;
+      height: 100px;
+    }
+    .size-showcase {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 15px;
+      margin-top: 15px;
+      flex-wrap: wrap;
+    }
+    .size-showcase img,
+    .size-showcase svg {
+      background: rgba(0,0,0,0.3);
+      border-radius: 8px;
+      padding: 5px;
+    }
+    .size-label {
+      font-size: 0.7rem;
+      opacity: 0.5;
+      text-align: center;
+    }
+    .selection {
+      text-align: center;
+      margin-top: 40px;
+      padding: 20px;
+      background: rgba(225, 29, 72, 0.15);
+      border-radius: 15px;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .selection h2 {
+      margin-bottom: 15px;
+    }
+    .fav-test {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Lume Logo Concepts</h1>
+  <p class="subtitle">Four distinct logo options for the 3D dating app</p>
+
+  <div class="logo-grid">
+    <!-- Logo 1: 3D Gem Heart -->
+    <div class="logo-card">
+      <h3>1. 3D Gem Heart</h3>
+      <p>Heart made of geometric facets—directly references the 3D profiles feature. Premium, romantic, dimensional.</p>
+      <div class="logo-container">
+        <img src="logo.svg" alt="3D Gem Heart">
+      </div>
+      <div class="size-showcase">
+        <div>
+          <img src="favicon.svg" alt="" style="width: 32px; height: 32px;">
+          <div class="size-label">32px</div>
+        </div>
+        <div>
+          <img src="logo-icon.svg" alt="" style="width: 64px; height: 64px;">
+          <div class="size-label">64px</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Logo 2: Lettermark L -->
+    <div class="logo-card">
+      <h3>2. Lettermark L</h3>
+      <p>Stylized "L" with 3D extrusion. Clean, modern, instantly recognizable. Works great at small sizes.</p>
+      <div class="logo-container">
+        <img src="logo-alt-1.svg" alt="Lettermark L">
+      </div>
+    </div>
+
+    <!-- Logo 3: Connected Links -->
+    <div class="logo-card">
+      <h3>3. Connected Links</h3>
+      <p>Two interlocking circles with heart in the center. Represents connection, partnership, the "match" moment.</p>
+      <div class="logo-container">
+        <img src="logo-alt-2.svg" alt="Connected Links">
+      </div>
+    </div>
+
+    <!-- Logo 4: Radiant Star -->
+    <div class="logo-card">
+      <h3>4. Radiant Star</h3>
+      <p>Four-point star/compass. Plays on "Lume" meaning light. Suggests guidance and discovery.</p>
+      <div class="logo-container">
+        <img src="logo-alt-3.svg" alt="Radiant Star">
+      </div>
+    </div>
+  </div>
+
+  <div class="selection">
+    <h2>Current Selection</h2>
+    <p>The <strong>3D Gem Heart</strong> is currently set as your main logo.</p>
+    <p style="font-size: 0.9rem; margin-top: 10px;">To change: Copy the content of any <code>logo-alt-X.svg</code> file to <code>logo.svg</code> and update <code>favicon.svg</code> and <code>logo-icon.svg</code> accordingly.</p>
+    <div class="fav-test">
+      <span>Favicon test:</span>
+      <img src="favicon.svg" alt="" style="width: 32px; height: 32px;">
+    </div>
+  </div>
+</body>
+</html>
